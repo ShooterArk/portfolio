@@ -12,10 +12,12 @@ import About from '@/components/home-personal/About';
 import Numbers from '@/components/common/Numbers';
 
 export const metadata: Metadata = {
-  title: 'webfolio',
+  title: 'Syed Yawar Shah | Full Stack Developer | ReactNative, NextJS, NodeJS specialist',
+  description:
+    'Full-stack developer Syed Yawar Shah builds high-performance web and mobile apps with React, React Native, Next.js and Node.js for startups and enterprises.',
   icons: {
-    icon: '/assets/imgs/favicon.ico',
-    shortcut: '/assets/imgs/favicon.ico',
+    icon: '/assets/imgs/Yawar-logo.png',
+    shortcut: '/assets/imgs/Yawar-logo.png',
   },
 };
 
