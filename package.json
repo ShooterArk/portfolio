@@ -1,27 +1,36 @@
 {
-  "name": "webfolio-nextjs",
+  "name": "portfolio-nextjs",
   "version": "0.1.0",
   "private": true,
   "scripts": {
     "dev": "next dev",
     "build": "next build",
     "start": "next start",
-    "lint": "next lint"
+    "lint": "eslint"
   },
   "dependencies": {
-    "eslint": "8.56.0",
-    "eslint-config-next": "14.1.0",
-    "firebase": "^10.13.2",
-    "gsap": "^3.12.5",
-    "isotope": "^1.0.0-alpha.3",
+    "firebase": "^13.4.0",
+    "gsap": "^3.15.1",
     "isotope-layout": "^3.0.6",
-    "next": "14.1.0",
-    "posthog-js": "^1.434.12",
-    "react": "18.2.0",
-    "react-calendly": "^4.3.1",
-    "react-dom": "18.2.0",
-    "react-responsive": "^10.0.0",
-    "react-scroll": "^1.9.0",
-    "swiper": "^8.4.7"
+    "next": "16.4.6",
+    "posthog-js": "^1.456.2",
+    "react": "19.3.0",
+    "react-calendly": "^4.4.0",
+    "react-dom": "19.3.0",
+    "react-scroll": "^1.9.3",
+    "resend": "^6.42.0",
+    "swiper": "^14.5.0"
+  },
+  "devDependencies": {
+    "@tailwindcss/turbopack": "4.3.3",
+    "@types/isotope-layout": "^3.0.15",
+    "@types/node": "^20",
+    "@types/react": "^19",
+    "@types/react-dom": "^19",
+    "@types/react-scroll": "^1.8.10",
+    "eslint": "^9",
+    "eslint-config-next": "16.4.6",
+    "tailwindcss": "4.3.3",
+    "typescript": "^5"
   }
 }

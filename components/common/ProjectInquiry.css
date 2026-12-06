@@ -1,0 +1,230 @@
+/* ---------- Section + bottom glow (same as the newsletter's .my-skills) ---------- */
+.pi-section {
+  position: relative;
+  overflow: hidden; /* keep the glow from bleeding into the next section */
+  isolation: isolate; /* lets z-index:-1 sit behind content but above the page bg */
+}
+
+.pi-section::after {
+  content: '';
+  position: absolute;
+  bottom: -50vw;
+  left: 5vw;
+  width: 80vw;
+  height: 80vw;
+  background: radial-gradient(circle, #ff3700 0%, transparent 66%);
+  opacity: 0.3;
+  z-index: -1;
+  pointer-events: none;
+}
+
+/* Honeypot field: off-screen, not display:none (some bots skip hidden fields) */
+.pi-hp {
+  position: absolute;
+  left: -10000px;
+  width: 1px;
+  height: 1px;
+  overflow: hidden;
+}
+
+/* ---------- Left column ---------- */
+.pi-intro {
+  position: sticky;
+  top: 120px;
+}
+
+.pi-steps {
+  margin-top: 40px;
+  padding: 0;
+  list-style: none;
+}
+
+.pi-steps li {
+  display: flex;
+  gap: 15px;
+  padding: 18px 0;
+  border-top: 1px solid rgba(255, 255, 255, 0.08);
+}
+
+.pi-steps li:last-child {
+  border-bottom: 1px solid rgba(255, 255, 255, 0.08);
+}
+
+.pi-stepNum {
+  flex-shrink: 0;
+  color: #fd5b38;
+  font-weight: 600;
+  font-size: 14px;
+  line-height: 1.7;
+}
+
+.pi-direct {
+  margin-top: 30px;
+  font-size: 15px;
+  opacity: 0.8;
+}
+
+.pi-direct a {
+  text-decoration: underline;
+}
+
+/* ---------- Form fields ---------- */
+.pi-field {
+  margin-bottom: 30px;
+}
+
+.pi-label {
+  display: block;
+  margin-bottom: 12px;
+  font-size: 15px;
+  font-weight: 500;
+  color: #fff;
+}
+
+.pi-optional {
+  font-weight: 300;
+  opacity: 0.6;
+}
+
+/* ---------- Custom dropdown ---------- */
+.pi-dropdown {
+  position: relative;
+}
+
+.pi-trigger {
+  width: 100%;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 15px;
+  padding: 15px 30px;
+  border: 1px solid rgba(255, 255, 255, 0.08);
+  border-radius: 30px;
+  background: transparent;
+  color: #fff;
+  font: inherit;
+  text-align: left;
+  cursor: pointer;
+  transition: border-color 0.4s;
+}
+
+.pi-trigger:hover,
+.pi-trigger:focus-visible,
+.pi-dropdownOpen .pi-trigger {
+  border-color: rgba(255, 255, 255, 0.4);
+  outline: none;
+}
+
+.pi-placeholder {
+  opacity: 0.5;
+}
+
+.pi-chevron {
+  flex-shrink: 0;
+  width: 12px;
+  height: 8px;
+  transition: transform 0.3s;
+}
+
+.pi-dropdownOpen .pi-chevron {
+  transform: rotate(180deg);
+}
+
+.pi-menu {
+  position: absolute;
+  z-index: 20;
+  top: calc(100% + 8px);
+  left: 0;
+  right: 0;
+  margin: 0;
+  padding: 8px;
+  list-style: none;
+  background: #1a1a1a;
+  border: 1px solid rgba(255, 255, 255, 0.1);
+  border-radius: 20px;
+  box-shadow: 0 20px 40px rgba(0, 0, 0, 0.5);
+  max-height: 280px;
+  overflow-y: auto;
+}
+
+.pi-option {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 12px 22px;
+  border-radius: 14px;
+  font-size: 15px;
+  color: rgba(255, 255, 255, 0.8);
+  cursor: pointer;
+}
+
+.pi-option:hover,
+.pi-optionFocused {
+  background: rgba(255, 255, 255, 0.06);
+  color: #fff;
+}
+
+.pi-optionSelected {
+  color: #fd5b38;
+}
+
+/* ---------- Service chips ---------- */
+.pi-chips {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 10px;
+}
+
+.pi-chip {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  padding: 11px 22px;
+  border: 1px solid rgba(255, 255, 255, 0.08);
+  border-radius: 30px;
+  background: transparent;
+  color: rgba(255, 255, 255, 0.75);
+  font: inherit;
+  font-size: 14px;
+  cursor: pointer;
+  transition: all 0.3s;
+}
+
+.pi-chip:hover {
+  border-color: rgba(255, 255, 255, 0.4);
+  color: #fff;
+}
+
+.pi-chipActive,
+.pi-chipActive:hover {
+  border-color: #fd5b38;
+  background: rgba(253, 91, 56, 0.12);
+  color: #fff;
+}
+
+.pi-chip svg {
+  width: 12px;
+  height: 12px;
+  color: #fd5b38;
+}
+
+/* ---------- Status ---------- */
+.pi-error {
+  margin: 0 0 20px;
+  color: #ff6b6b;
+  font-size: 15px;
+}
+
+.pi-success {
+  padding: 60px 40px;
+  border: 1px solid rgba(255, 255, 255, 0.08);
+  border-radius: 30px;
+  text-align: center;
+}
+
+@media (max-width: 991px) {
+  .pi-intro {
+    position: static;
+    margin-bottom: 60px;
+  }
+}
