@@ -1,6 +1,7 @@
 import './globals.css';
 
 import Script from 'next/script';
+import { Plus_Jakarta_Sans } from 'next/font/google';
 import Lines from '@/components/common/Lines';
 import ProgressScroll from '@/components/common/ProgressScroll';
 import Cursor from '@/components/common/cusor';
@@ -9,31 +10,31 @@ import { RootRefProvider } from '@/components/common/RootRefContext';
 import { PostHogProvider } from '@/helpers/posthog-provider';
 import type { Metadata } from 'next';
 
+// Self-hosted and preloaded by next/font (no request to Google at runtime).
+// No `weight` means the variable font: one file covers every weight 200–800.
+// Applied as a class on <body>, which outranks style.css's `body { font-family }`.
+const jakarta = Plus_Jakarta_Sans({
+  subsets: ['latin'],
+  display: 'swap',
+});
+
 // Site-wide fallback; pages override `description` with their own.
 export const metadata: Metadata = {
   description:
     'Syed Yawar Shah is a full-stack developer building high-performance web and mobile applications with React, React Native, Next.js and Node.js.',
 };
 
+// Linked directly rather than through plugins.css, whose @import chain made the
+// browser fetch these one round trip late. Order matters: style.css comes last.
+// Dropped from the old chain as unused: pe-icon-7-stroke, magnific-popup,
+// justifiedGallery, YouTubePopUp.
 const stylesheets = [
-  '/assets/css/plugins.css',
+  '/assets/css/plugins/bootstrap.min.css',
+  '/assets/css/plugins/animate.min.css',
+  '/assets/css/plugins/themify-icons.css',
+  '/assets/css/plugins/fontawesome-all.min.css',
+  '/assets/css/plugins/swiper.min.css',
   '/assets/css/style.css',
-  // 'https://fonts.googleapis.com/css?family=Poppins:100,200,300,400,500,600,700,800,900&display=swap',
-  'https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@200;300;400;500;600;700&display=swap',
-];
-
-// Order matters: plugins.js / TweenMax / gsap etc. must load before scripts.js.
-const beforeInteractiveScripts = [
-  '/assets/js/ScrollTrigger.min.js',
-  '/assets/js/ScrollSmoother.min.js',
-  '/assets/js/plugins.js',
-  '/assets/js/TweenMax.min.js',
-  '/assets/js/charming.min.js',
-  '/assets/js/countdown.js',
-  '/assets/js/gsap.min.js',
-  '/assets/js/splitting.min.js',
-  '/assets/js/isotope.pkgd.min.js',
-  '/assets/js/imgReveal/imagesloaded.pkgd.min.js',
 ];
 
 export default function RootLayout({ children }: LayoutProps<'/'>) {
@@ -41,7 +42,7 @@ export default function RootLayout({ children }: LayoutProps<'/'>) {
     <html lang="en">
       <PostHogProvider>
         <RootRefProvider>
-          <body suppressHydrationWarning>
+          <body className={jakarta.className} suppressHydrationWarning>
             {stylesheets.map((href) => (
               <link key={href} rel="stylesheet" href={href} precedence="default" />
             ))}
@@ -50,12 +51,13 @@ export default function RootLayout({ children }: LayoutProps<'/'>) {
             <Lines />
             <Navbar />
             {children}
-            {beforeInteractiveScripts.map((src) => (
-              <Script key={src} src={src} strategy="beforeInteractive" />
-            ))}
-            {/* lazyOnload: scripts.js (WOW etc.) mutates page DOM, so it must run
-                after the page segment hydrates — the layout hydrates first. */}
-            <Script src="/assets/js/scripts.js" strategy="lazyOnload" />
+            {/* WOW.js reveal-on-scroll for `.wow` elements, all below the fold.
+                Everything else the template loaded globally (Bootstrap JS, GSAP
+                x2, TweenMax, ScrollSmoother, Isotope, imagesLoaded, Splitting,
+                countdown, charming) was unused: components import gsap and
+                isotope-layout from npm. lazyOnload so it never competes with
+                first paint and runs after the page has hydrated. */}
+            <Script src="/assets/js/wow-init.js" strategy="lazyOnload" />
           </body>
         </RootRefProvider>
       </PostHogProvider>

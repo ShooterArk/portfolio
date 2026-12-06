@@ -5,7 +5,7 @@ function Wroks2() {
     <div className="section-padding pt-0">
       <div className="container">
         <div className="img">
-          <img src="/assets/imgs/works/3/6.jpg" alt="" />
+          <img loading="lazy" src="/assets/imgs/works/3/6.jpg" alt="" />
         </div>
       </div>
     </div>

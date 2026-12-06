@@ -29,7 +29,7 @@ function Services() {
           <div className="col-lg-4">
             <div className="item sub-bg">
               <div className="icon-img-60 opacity-5 mb-40">
-                <img src="/assets/imgs/serv-icons/5.png" alt="" />
+                <img loading="lazy" src="/assets/imgs/serv-icons/5.png" alt="" />
               </div>
               <h5>Full-Stack Development</h5>
               <div className="text mt-40">
@@ -50,7 +50,7 @@ function Services() {
           <div className="col-lg-4">
             <div className="item sub-bg md-mb30">
               <div className="icon-img-60 opacity-5 mb-40">
-                <img src="/assets/imgs/serv-icons/4.png" alt="" />
+                <img loading="lazy" src="/assets/imgs/serv-icons/4.png" alt="" />
               </div>
               <h5>Mobile App Development</h5>
               <div className="text mt-40">
@@ -71,7 +71,7 @@ function Services() {
           <div className="col-lg-4">
             <div className="item sub-bg md-mb30">
               <div className="icon-img-60 opacity-5 mb-40">
-                <img src="/assets/imgs/serv-icons/3.png" alt="" />
+                <img loading="lazy" src="/assets/imgs/serv-icons/3.png" alt="" />
               </div>
               <h5>AI Development</h5>
               <div className="text mt-40">

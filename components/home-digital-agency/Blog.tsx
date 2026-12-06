@@ -37,7 +37,7 @@ function Blog() {
                 </div>
               </div>
               <div className="img fit-img">
-                <img src="/assets/imgs/blog/1.jpg" alt="" />
+                <img loading="lazy" src="/assets/imgs/blog/1.jpg" alt="" />
               </div>
               <div className="cont pt-30">
                 <h5>Design Inspiration: Where to Find Creative Ideas</h5>
@@ -66,7 +66,7 @@ function Blog() {
                 </div>
               </div>
               <div className="img fit-img">
-                <img src="/assets/imgs/blog/2.jpg" alt="" />
+                <img loading="lazy" src="/assets/imgs/blog/2.jpg" alt="" />
               </div>
               <div className="cont pt-30">
                 <h5>Typography: Choosing Fonts for Maximum Impact</h5>
@@ -95,7 +95,7 @@ function Blog() {
                 </div>
               </div>
               <div className="img fit-img">
-                <img src="/assets/imgs/blog/3.jpg" alt="" />
+                <img loading="lazy" src="/assets/imgs/blog/3.jpg" alt="" />
               </div>
               <div className="cont pt-30">
                 <h5>Design Inspiration: Where to Find Creative Ideas</h5>

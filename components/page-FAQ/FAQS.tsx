@@ -85,13 +85,13 @@ function FAQS() {
         </div>
       </div>
       <div className="img1">
-        <img src="/assets/imgs/intro/03.jpg" alt="" />
+        <img loading="lazy" src="/assets/imgs/intro/03.jpg" alt="" />
       </div>
       <div className="img2">
-        <img src="/assets/imgs/arw0.png" alt="" />
+        <img loading="lazy" src="/assets/imgs/arw0.png" alt="" />
       </div>
       <div className="img3">
-        <img src="/assets/imgs/intro/04.jpg" alt="" />
+        <img loading="lazy" src="/assets/imgs/intro/04.jpg" alt="" />
       </div>
     </section>
   );

@@ -53,6 +53,8 @@ function Header() {
                       <img
                         src="/assets/imgs/icon-img/arrow-down-big.png"
                         alt=""
+                        width={170}
+                        height={157}
                       />
                     </div>
                   </div>

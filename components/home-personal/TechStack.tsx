@@ -18,7 +18,7 @@ function TechStack() {
           <div className="col-lg-2 col-md-4 col-6">
             <div className="item mb-30">
               <div className="img">
-                <img src="/assets/imgs/tech/reactjs 1.svg" alt="" />
+                <img loading="lazy" src="/assets/imgs/tech/reactjs 1.svg" alt="" />
               </div>
               <h6 className="fz-18">ReactJS / ReactNative</h6>
             </div>
@@ -27,7 +27,7 @@ function TechStack() {
             <div className="item mb-30">
               <div className="item mb-30">
                 <div className="img">
-                  <img src="/assets/imgs/tech/nextjs2.svg" alt="" />
+                  <img loading="lazy" src="/assets/imgs/tech/nextjs2.svg" alt="" />
                 </div>
                 <h6 className="fz-18">NextJS</h6>
               </div>
@@ -37,7 +37,7 @@ function TechStack() {
             <div className="item mb-30">
               <div className="item mb-30">
                 <div className="img">
-                  <img src="/assets/imgs/tech/storybook.svg" alt="" />
+                  <img loading="lazy" src="/assets/imgs/tech/storybook.svg" alt="" />
                 </div>
                 <h6 className="fz-18">StoryBook</h6>
               </div>
@@ -47,7 +47,7 @@ function TechStack() {
             <div className="item mb-30">
               <div className="item mb-30">
                 <div className="img">
-                  <img src="/assets/imgs/tech/ts.svg" alt="" />
+                  <img loading="lazy" src="/assets/imgs/tech/ts.svg" alt="" />
                 </div>
                 <h6 className="fz-18">Typescript</h6>
               </div>
@@ -57,7 +57,7 @@ function TechStack() {
             <div className="item mb-30">
               <div className="item mb-30">
                 <div className="img">
-                  <img src="/assets/imgs/tech/tailwindcss.svg" alt="" />
+                  <img loading="lazy" src="/assets/imgs/tech/tailwindcss.svg" alt="" />
                 </div>
                 <h6 className="fz-18">TailwindCSS</h6>
               </div>
@@ -67,7 +67,7 @@ function TechStack() {
             <div className="item mb-30">
               <div className="item mb-30">
                 <div className="img">
-                  <img src="/assets/imgs/tech/webflow.svg" alt="" />
+                  <img loading="lazy" src="/assets/imgs/tech/webflow.svg" alt="" />
                 </div>
                 <h6 className="fz-18">Webflow</h6>
               </div>
@@ -77,7 +77,7 @@ function TechStack() {
             <div className="item mb-30">
               <div className="item mb-30">
                 <div className="img">
-                  <img src="/assets/imgs/tech/cypress.svg" alt="" />
+                  <img loading="lazy" src="/assets/imgs/tech/cypress.svg" alt="" />
                 </div>
                 <h6 className="fz-18">Cypress</h6>
               </div>
@@ -87,7 +87,7 @@ function TechStack() {
             <div className="item mb-30">
               <div className="item mb-30">
                 <div className="img">
-                  <img src="/assets/imgs/tech/jest.svg" alt="" />
+                  <img loading="lazy" src="/assets/imgs/tech/jest.svg" alt="" />
                 </div>
                 <h6 className="fz-18">Jest</h6>
               </div>
@@ -97,7 +97,7 @@ function TechStack() {
             <div className="item mb-30">
               <div className="item mb-30">
                 <div className="img">
-                  <img src="/assets/imgs/tech/algolia.svg" alt="" />
+                  <img loading="lazy" src="/assets/imgs/tech/algolia.svg" alt="" />
                 </div>
                 <h6 className="fz-18">Algolia</h6>
               </div>
@@ -107,7 +107,7 @@ function TechStack() {
             <div className="item mb-30">
               <div className="item mb-30">
                 <div className="img">
-                  <img src="/assets/imgs/tech/nodejs.svg" alt="" />
+                  <img loading="lazy" src="/assets/imgs/tech/nodejs.svg" alt="" />
                 </div>
                 <h6 className="fz-18">NodeJS</h6>
               </div>
@@ -117,7 +117,7 @@ function TechStack() {
             <div className="item mb-30">
               <div className="item mb-30">
                 <div className="img">
-                  <img src="/assets/imgs/tech/nestjs.svg" alt="" />
+                  <img loading="lazy" src="/assets/imgs/tech/nestjs.svg" alt="" />
                 </div>
                 <h6 className="fz-18">NestJS</h6>
               </div>
@@ -127,7 +127,7 @@ function TechStack() {
             <div className="item mb-30">
               <div className="item mb-30">
                 <div className="img">
-                  <img src="/assets/imgs/tech/mongodb 1.svg" alt="" />
+                  <img loading="lazy" src="/assets/imgs/tech/mongodb 1.svg" alt="" />
                 </div>
                 <h6 className="fz-18">MongoDB</h6>
               </div>
@@ -137,7 +137,7 @@ function TechStack() {
             <div className="item mb-30">
               <div className="item mb-30">
                 <div className="img">
-                  <img src="/assets/imgs/tech/firebase.svg" alt="" />
+                  <img loading="lazy" src="/assets/imgs/tech/firebase.svg" alt="" />
                 </div>
                 <h6 className="fz-18">Firebase</h6>
               </div>
@@ -147,7 +147,7 @@ function TechStack() {
             <div className="item mb-30">
               <div className="item mb-30">
                 <div className="img">
-                  <img src="/assets/imgs/tech/supabase.svg" alt="" />
+                  <img loading="lazy" src="/assets/imgs/tech/supabase.svg" alt="" />
                 </div>
                 <h6 className="fz-18">Supabase</h6>
               </div>
@@ -157,7 +157,7 @@ function TechStack() {
             <div className="item mb-30">
               <div className="item mb-30">
                 <div className="img">
-                  <img src="/assets/imgs/tech/github.svg" alt="" />
+                  <img loading="lazy" src="/assets/imgs/tech/github.svg" alt="" />
                 </div>
                 <h6 className="fz-18">Github</h6>
               </div>

@@ -8,19 +8,19 @@ function About() {
           <div className="col-lg-5 valign">
             <div className="profile-img">
               <div className="img">
-                <img src="/assets/imgs/header/p2.png" alt="" />
+                <img loading="lazy" src="/assets/imgs/header/p2.png" alt="" />
               </div>
               <span className="icon">
-                <img src="/assets/imgs/resume/icon1.png" alt="" />
+                <img loading="lazy" src="/assets/imgs/resume/icon1.png" alt="" />
               </span>
               <span className="icon">
-                <img src="/assets/imgs/resume/icon2.png" alt="" />
+                <img loading="lazy" src="/assets/imgs/resume/icon2.png" alt="" />
               </span>
               <span className="icon" id="photoshop-icon">
-                <img src="/assets/imgs/resume/icon3.png" alt="" />
+                <img loading="lazy" src="/assets/imgs/resume/icon3.png" alt="" />
               </span>
               <span className="icon">
-                <img src="/assets/imgs/tech/ts.svg" alt="" />
+                <img loading="lazy" src="/assets/imgs/tech/ts.svg" alt="" />
               </span>
             </div>
           </div>
@@ -39,19 +39,19 @@ function About() {
                   style={{ position: 'absolute', top: "-9rem", borderWidth: 0, height: 480 }}
                 >
                   <span className="icon">
-                    <img src="/assets/imgs/tech/reactjs 1.svg" alt="" />
+                    <img loading="lazy" src="/assets/imgs/tech/reactjs 1.svg" alt="" />
                   </span>
                   <span className="icon">
-                    <img src="/assets/imgs/tech/firebase.svg" alt="" />
+                    <img loading="lazy" src="/assets/imgs/tech/firebase.svg" alt="" />
                   </span>
                   <span className="icon" id="typescript-icon">
-                    <img src="/assets/imgs/tech/ts.svg" alt="" />
+                    <img loading="lazy" src="/assets/imgs/tech/ts.svg" alt="" />
                   </span>
                   <span className="icon">
-                    <img src="/assets/imgs/tech/nextjs2.svg" alt="" />
+                    <img loading="lazy" src="/assets/imgs/tech/nextjs2.svg" alt="" />
                   </span>
                   {/* <span className="icon">
-                    <img src="/assets/imgs/tech/cypress.svg" alt="" />
+                    <img loading="lazy" src="/assets/imgs/tech/cypress.svg" alt="" />
                   </span> */}
                 </div>
 
@@ -67,7 +67,7 @@ function About() {
                         </div>
                         <div className="ml-auto">
                           <div className="icon-img-40">
-                            <img src="/assets/imgs/arw0.png" alt="" />
+                            <img loading="lazy" src="/assets/imgs/arw0.png" alt="" />
                           </div>
                         </div>
                       </div>
@@ -82,7 +82,7 @@ function About() {
                         </div>
                         <div className="ml-auto">
                           <div className="icon-img-40">
-                            <img src="/assets/imgs/arw0.png" alt="" />
+                            <img loading="lazy" src="/assets/imgs/arw0.png" alt="" />
                           </div>
                         </div>
                       </div>

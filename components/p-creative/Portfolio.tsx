@@ -34,7 +34,7 @@ function Portfolio() {
                     </div>
                     <div className="ml-auto">
                       <a href="/project-details" className="arrow">
-                        <img
+                        <img loading="lazy"
                           src="/assets/imgs/icon-img/arrow-down-big.png"
                           alt=""
                         />

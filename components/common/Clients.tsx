@@ -19,7 +19,7 @@ const logos = [
 const Logo = ({ src, alt, size }: (typeof logos)[number]) => (
   <div className="item">
     <div className={`img ${size}`}>
-      <img src={src} alt={alt} />
+      <img loading="lazy" src={src} alt={alt} />
     </div>
   </div>
 );

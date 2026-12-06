@@ -111,7 +111,7 @@ function Portfolio() {
               </div>
               <div className="col-lg-7">
                 <div className="img">
-                  <img src="/assets/imgs/company-images/rsvlts.webp" alt="rsvlts" />
+                  <img loading="lazy" src="/assets/imgs/company-images/rsvlts.webp" alt="rsvlts" />
                 </div>
               </div>
             </div>
@@ -147,7 +147,7 @@ function Portfolio() {
               </div>
               <div className="col-lg-7">
                 <div className="img">
-                  <img src="/assets/imgs/company-images/HIT.webp" alt="hit" />
+                  <img loading="lazy" src="/assets/imgs/company-images/HIT.webp" alt="hit" />
                 </div>
               </div>
             </div>
@@ -183,7 +183,7 @@ function Portfolio() {
               </div>
               <div className="col-lg-7">
                 <div className="img">
-                  <img
+                  <img loading="lazy"
                     src="/assets/imgs/company-images/datacakes.webp"
                     alt="datacakes"
                   />
@@ -222,7 +222,7 @@ function Portfolio() {
               </div>
               <div className="col-lg-7">
                 <div className="img">
-                  <img
+                  <img loading="lazy"
                     src="/assets/imgs/company-images/narchie.webp"
                     alt="narchie"
                   />
@@ -264,7 +264,7 @@ function Portfolio() {
               </div>
               <div className="col-lg-7">
                 <div className="img">
-                  <img
+                  <img loading="lazy"
                     src="/assets/imgs/company-images/Contrax.webp"
                     alt="contrax"
                   />
@@ -303,7 +303,7 @@ function Portfolio() {
               </div>
               <div className="col-lg-7">
                 <div className="img">
-                  <img
+                  <img loading="lazy"
                     src="/assets/imgs/company-images/kleta.webp"
                     alt="kleta"
                   />
@@ -343,7 +343,7 @@ function Portfolio() {
               </div>
               <div className="col-lg-7">
                 <div className="img">
-                  <img
+                  <img loading="lazy"
                     src="/assets/imgs/company-images/squadra.webp"
                     alt="squadra"
                   />
@@ -382,7 +382,7 @@ function Portfolio() {
               </div>
               <div className="col-lg-7">
                 <div className="img">
-                  <img src="/assets/imgs/company-images/gfy.webp" alt="gfy" />
+                  <img loading="lazy" src="/assets/imgs/company-images/gfy.webp" alt="gfy" />
                 </div>
               </div>
             </div>

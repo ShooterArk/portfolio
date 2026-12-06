@@ -92,7 +92,7 @@ function Testimonials() {
                           borderRadius: 100,
                         }}
                       >
-                        <img
+                        <img loading="lazy"
                           src="/assets/imgs/svgs/rsvlts-icon.svg"
                           style={{ width: 35, height: 35 }}
                           alt=""
@@ -132,7 +132,7 @@ function Testimonials() {
                           borderRadius: 100,
                         }}
                       >
-                        {/* <img src="/assets/imgs/testim/t1.jpg" alt="" /> */}
+                        {/* <img loading="lazy" src="/assets/imgs/testim/t1.jpg" alt="" /> */}
                         <h4>T</h4>
                       </div>
                     </div>
@@ -173,7 +173,7 @@ function Testimonials() {
                           borderRadius: 100,
                         }}
                       >
-                        <img
+                        <img loading="lazy"
                           src="/assets/imgs/svgs/contrax.svg"
                           style={{ width: 60, height: 23 }}
                           alt=""
@@ -214,7 +214,7 @@ function Testimonials() {
                           borderRadius: 100,
                         }}
                       >
-                        <img
+                        <img loading="lazy"
                           src="/assets/imgs/svgs/go-farm-yourself.svg"
                           style={{
                             width: 180,
@@ -261,7 +261,7 @@ function Testimonials() {
                           borderRadius: 100,
                         }}
                       >
-                        {/* <img src="/assets/imgs/testim/t1.jpg" alt="" /> */}
+                        {/* <img loading="lazy" src="/assets/imgs/testim/t1.jpg" alt="" /> */}
                         <h4>MC</h4>
                       </div>
                     </div>

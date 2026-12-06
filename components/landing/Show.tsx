@@ -7,7 +7,7 @@ function Show() {
         <div className="row">
           <div className="col-lg-6">
             <div className="img md-mb50">
-              <img src="/landing-preview/img/resp.png" alt="" />
+              <img loading="lazy" src="/landing-preview/img/resp.png" alt="" />
             </div>
           </div>
           <div className="col-lg-5 offset-lg-1 valign">

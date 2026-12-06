@@ -81,7 +81,7 @@ function Navbar() {
                     <div className="col-lg">
                       <a className="item-img text-center" href="/home-main">
                         <span className="img">
-                          <img src="/assets/imgs/menu/1.png" alt="" />
+                          <img loading="lazy" src="/assets/imgs/menu/1.png" alt="" />
                         </span>
                         <span className="mt-15">Main Home</span>
                       </a>
@@ -92,7 +92,7 @@ function Navbar() {
                         href="/home-modern-studio"
                       >
                         <span className="img">
-                          <img src="/assets/imgs/menu/2.png" alt="" />
+                          <img loading="lazy" src="/assets/imgs/menu/2.png" alt="" />
                         </span>
                         <span className="mt-15">Modern Studio</span>
                       </a>
@@ -103,7 +103,7 @@ function Navbar() {
                         href="/home-creative-agency"
                       >
                         <span className="img">
-                          <img src="/assets/imgs/menu/3.png" alt="" />
+                          <img loading="lazy" src="/assets/imgs/menu/3.png" alt="" />
                         </span>
                         <span className="mt-15">Creative Agency</span>
                       </a>
@@ -114,7 +114,7 @@ function Navbar() {
                         href="/home-digital-agency"
                       >
                         <span className="img">
-                          <img src="/assets/imgs/menu/4.png" alt="" />
+                          <img loading="lazy" src="/assets/imgs/menu/4.png" alt="" />
                         </span>
                         <span className="mt-15">Digital Agency</span>
                       </a>
@@ -122,7 +122,7 @@ function Navbar() {
                     <div className="col-lg">
                       <a className="item-img text-center" href="/home-personal">
                         <span className="img">
-                          <img src="/assets/imgs/menu/5.png" alt="" />
+                          <img loading="lazy" src="/assets/imgs/menu/5.png" alt="" />
                         </span>
                         <span className="mt-15">Freelancer</span>
                       </a>
