@@ -8,10 +8,6 @@ export const metadata: Metadata = {
   title: 'webfolio',
   description:
     'Get in touch with Syed Yawar Shah to discuss your web or mobile app project. Send a message through the form or reach out by email.',
-  icons: {
-    icon: '/assets/imgs/favicon.ico',
-    shortcut: '/assets/imgs/favicon.ico',
-  },
 };
 
 export default function Home() {

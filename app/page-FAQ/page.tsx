@@ -8,10 +8,6 @@ import type { Metadata } from 'next';
 
 export const metadata: Metadata = {
   title: 'webfolio',
-  icons: {
-    icon: '/assets/imgs/favicon.ico',
-    shortcut: '/assets/imgs/favicon.ico',
-  },
 };
 
 export default function Home() {

@@ -15,10 +15,6 @@ export const metadata: Metadata = {
   title: 'Syed Yawar Shah | Full Stack Developer | ReactNative, NextJS, NodeJS specialist',
   description:
     'Full-stack developer Syed Yawar Shah builds high-performance web and mobile apps with React, React Native, Next.js and Node.js for startups and enterprises.',
-  icons: {
-    icon: '/assets/imgs/Yawar-logo.png',
-    shortcut: '/assets/imgs/Yawar-logo.png',
-  },
 };
 
 export default function Home() {
