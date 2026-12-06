@@ -215,6 +215,7 @@ figure {
 
 .sub-bg {
   background: #121212 !important;
+  border: 1px solid rgba(255, 255, 255, 0.05);
 }
 
 .sub-bg2 {
@@ -3952,6 +3953,23 @@ body.loaded {
   z-index: 3;
 }
 
+.about-author .profile-img #photoshop-icon {
+  bottom: 160px;
+  left: -30px;
+  -webkit-transform: rotate(-10deg);
+  -ms-transform: rotate(-10deg);
+  transform: rotate(-10deg);
+}
+
+.about-author .profile-img #typescript-icon {
+  bottom: 160px;
+  left: -30px;
+  -webkit-transform: rotate(-10deg);
+  -ms-transform: rotate(-10deg);
+  transform: rotate(-10deg);
+  visibility: collapse;
+}
+
 .about-author .profile-img .icon:nth-of-type(1) {
   top: 30px;
   left: 50px;
@@ -3971,22 +3989,25 @@ body.loaded {
   z-index: -1;
 }
 
+/* Firebase icon */
 .about-author .profile-img .icon:nth-of-type(3) {
-  bottom: 30px;
-  left: -25px;
+  bottom: -25px;
+  left: -70px;
   -webkit-transform: rotate(-10deg);
   -ms-transform: rotate(-10deg);
   transform: rotate(-10deg);
 }
 
+/* TS icon */
 .about-author .profile-img .icon:nth-of-type(4) {
-  bottom: 50px;
-  right: 40px;
-  -webkit-transform: rotate(-10deg);
-  -ms-transform: rotate(-10deg);
-  transform: rotate(-10deg);
+  bottom: -10px;
+  right: 100px;
+  -webkit-transform: rotate(20deg);
+  -ms-transform: rotate(20deg);
+  transform: rotate(20deg);
 }
 
+/* NextJs icon */
 .about-author .profile-img .icon:nth-of-type(5) {
   top: 75px;
   right: 120px;
@@ -4538,9 +4559,9 @@ body.loaded {
 }
 
 .clients-carso.in-circle .item {
-  width: 220px;
-  height: 220px;
-  line-height: 220px;
+  width: 200px;
+  height: 200px;
+  line-height: 200px;
   border: 1px solid rgba(225, 255, 255, 0.1);
   border-radius: 50%;
 }
@@ -5383,9 +5404,9 @@ footer.clean-footer.crev .circle-blur {
 }
 
 .numbers-crev .item h3 {
-  font-size: 100px;
+  font-size: 50px;
   font-weight: 800;
-  line-height: 1;
+  line-height: 2;
   -webkit-transform: translateY(20px);
   -ms-transform: translateY(20px);
   transform: translateY(20px);
@@ -5912,7 +5933,6 @@ footer.clean-footer.crev .circle-blur {
 }
 
 .work-card .card-item .cont {
-  height: 100%;
   padding: 40px;
   display: -webkit-box;
   display: -ms-flexbox;
@@ -5924,6 +5944,10 @@ footer.clean-footer.crev .circle-blur {
   -webkit-box-pack: justify;
   -ms-flex-pack: justify;
   justify-content: space-between;
+}
+
+.work-card .card-item .cont div {
+  margin-bottom: 10px;
 }
 
 .work-card .card-item .cont .tag {
@@ -7219,6 +7243,13 @@ footer.clean-footer.crev .circle-blur {
   margin-left: 15px;
 }
 
+/* Swiper injects the same right-pointing chevron into both buttons;
+   flip it on the prev button (Swiper's own CSS does this, but we don't load it). */
+.swiper-button-prev .swiper-navigation-icon {
+  transform: rotate(180deg);
+  order: -1; /* chevron leads the arrow, mirroring the next button */
+}
+
 /* Team
 -----------------------------------------------------------------*/
 .team .item {
@@ -7709,7 +7740,7 @@ footer.clean-footer.crev .circle-blur {
 }
 
 .testim-modern .swiper-slide {
-  width: 500px;
+  width: 400px;
 }
 
 .testim-modern .item {
@@ -7722,10 +7753,6 @@ footer.clean-footer.crev .circle-blur {
   min-height: 404px;
 }
 
-.testim-modern .item .cont p {
-  font-size: 20px;
-}
-
 .testim-modern .item .info {
   padding: 20px 40px;
   border: 1px solid rgba(255, 255, 255, 0.1);
@@ -7736,6 +7763,22 @@ footer.clean-footer.crev .circle-blur {
   width: 70px;
   height: 70px;
   border-radius: 50%;
+}
+
+.tag-container {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 12px;
+}
+
+.tag-container .tag {
+    font-size: 12px;
+    letter-spacing: 1px;
+    text-transform: uppercase;
+    padding: 5px 15px;
+    margin-top: 10px;
+    border: 1px solid rgba(255, 255, 255, 0.1);
+    border-radius: 30px;
 }
 
 /* Videos
@@ -8098,6 +8141,7 @@ footer.clean-footer.crev .circle-blur {
     width: 600px;
     margin: 0 auto 50px;
   }
+
   .my-skills .item .box-bord {
     border-radius: 200px;
   }

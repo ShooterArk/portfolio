@@ -1,0 +1,22 @@
+/*
+ * Tailwind v4, set up to live alongside the template's Bootstrap + style.css.
+ *
+ * - No Preflight (Tailwind's CSS reset): it restyles headings, lists, images,
+ *   buttons etc. and is what broke the navbar.
+ * - prefix(tw): every Tailwind class is written as `tw:flex`, `tw:md:hidden`,
+ *   so it can never collide with template classes like `container`,
+ *   `collapse`, `mt-20` or `mb-30` (which mean different things in Tailwind).
+ */
+@layer theme, base, components, utilities;
+@import 'tailwindcss/theme.css' layer(theme) prefix(tw);
+@import 'tailwindcss/utilities.css' layer(utilities);
+
+/* Match Bootstrap's breakpoints so `tw:md:` / `tw:lg:` line up with the
+   template's `col-md-*` / `col-lg-*` and its own media queries. */
+@theme {
+  --breakpoint-sm: 576px;
+  --breakpoint-md: 768px;
+  --breakpoint-lg: 992px;
+  --breakpoint-xl: 1200px;
+  --breakpoint-2xl: 1400px;
+}

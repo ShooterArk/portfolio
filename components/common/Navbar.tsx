@@ -1,0 +1,244 @@
+'use client';
+import React, { useContext, useEffect, useState } from 'react';
+import Link from 'next/link';
+import CalendlyPopup from '../home-personal/Calendly';
+import { RootRefContext } from './RootRefContext';
+
+function Navbar() {
+  const [rootElement, setRootElement] = useState<HTMLElement | null>(null);
+  const rootRef = useContext(RootRefContext);
+  useEffect(() => {
+    setRootElement(rootRef.current);
+  }, []);
+
+  function handleScroll() {
+    const bodyScroll = window.scrollY;
+    const navbar = document.querySelector('.navbar');
+
+
+    navbar?.classList.toggle('nav-scroll', bodyScroll > 300);
+  }
+
+  useEffect(() => {
+    window.addEventListener('scroll', handleScroll);
+    return () => window.removeEventListener('scroll', handleScroll);
+  }, []);
+  useEffect(() => {
+    setRootElement(rootRef.current);
+  }, []);
+
+  function handleDropdownMouseMove(event: React.MouseEvent<HTMLElement>) {
+    event.currentTarget.querySelector('.dropdown-menu')?.classList.add('show');
+  }
+
+  function handleDropdownMouseLeave(event: React.MouseEvent<HTMLElement>) {
+    event.currentTarget
+      .querySelector('.dropdown-menu')
+      ?.classList.remove('show');
+  }
+  return (
+    <nav className="navbar navbar-expand-lg bord blur" style={{ minHeight: 60 }}>
+      <div className="container o-hidden" >
+        <Link className="logo icon-img-100" href="/">
+          <img src="/assets/imgs/Yawar-logo.png" alt="logo" />
+        </Link>
+
+        {/* Mobile-only contact button. This was a <button> (the menu toggler)
+            wrapping the Calendly <button>, which is invalid HTML. The menu it
+            toggled is commented out below, so it's a plain wrapper now. */}
+        <div className="navbar-toggler">
+          <CalendlyPopup text="Book a call" className="butn butn-sm butn-bg main-colorbg radius-5 tw:text-white" rootElement={rootElement} />
+        </div>
+
+        <div
+          className="collapse navbar-collapse tw:justify-center"
+          id="navbarSupportedContent"
+        >
+          <ul className="navbar-nav">
+            <li className="nav-item">
+              <a className="rolling-text" href="/about">
+                About Me
+              </a>
+            </li>
+            {/* <li
+              onMouseLeave={handleDropdownMouseLeave}
+              onMouseMove={handleDropdownMouseMove}
+              className="nav-item dropdown"
+            >
+              <a
+                className="nav-link dropdown-toggle"
+                data-toggle="dropdown"
+                href="#"
+                role="button"
+                aria-haspopup="true"
+                aria-expanded="false"
+              >
+                <span className="rolling-text">Demos</span>
+              </a>
+              <div className="dropdown-menu mega-menu">
+                <div className="container">
+                  <div className="row">
+                    <div className="col-lg">
+                      <a className="item-img text-center" href="/home-main">
+                        <span className="img">
+                          <img loading="lazy" src="/assets/imgs/menu/1.png" alt="" />
+                        </span>
+                        <span className="mt-15">Main Home</span>
+                      </a>
+                    </div>
+                    <div className="col-lg">
+                      <a
+                        className="item-img text-center"
+                        href="/home-modern-studio"
+                      >
+                        <span className="img">
+                          <img loading="lazy" src="/assets/imgs/menu/2.png" alt="" />
+                        </span>
+                        <span className="mt-15">Modern Studio</span>
+                      </a>
+                    </div>
+                    <div className="col-lg">
+                      <a
+                        className="item-img text-center"
+                        href="/home-creative-agency"
+                      >
+                        <span className="img">
+                          <img loading="lazy" src="/assets/imgs/menu/3.png" alt="" />
+                        </span>
+                        <span className="mt-15">Creative Agency</span>
+                      </a>
+                    </div>
+                    <div className="col-lg">
+                      <a
+                        className="item-img text-center"
+                        href="/home-digital-agency"
+                      >
+                        <span className="img">
+                          <img loading="lazy" src="/assets/imgs/menu/4.png" alt="" />
+                        </span>
+                        <span className="mt-15">Digital Agency</span>
+                      </a>
+                    </div>
+                    <div className="col-lg">
+                      <a className="item-img text-center" href="/home-personal">
+                        <span className="img">
+                          <img loading="lazy" src="/assets/imgs/menu/5.png" alt="" />
+                        </span>
+                        <span className="mt-15">Freelancer</span>
+                      </a>
+                    </div>
+                  </div>
+                </div>
+              </div>
+            </li> */}
+            {/* <li
+              onMouseLeave={handleDropdownMouseLeave}
+              onMouseMove={handleDropdownMouseMove}
+              className="nav-item dropdown"
+            >
+              <a
+                className="nav-link dropdown-toggle"
+                data-toggle="dropdown"
+                href="#"
+                role="button"
+                aria-haspopup="true"
+                aria-expanded="false"
+              >
+                <span className="rolling-text">Pages</span>
+              </a>
+              <ul className="dropdown-menu">
+                <li>
+                  <a className="dropdown-item" href="/page-about">
+                    About Us
+                  </a>
+                </li>
+                <li>
+                  <a className="dropdown-item" href="/page-services">
+                    Services
+                  </a>
+                </li>
+                <li>
+                  <a className="dropdown-item" href="/page-services-details">
+                    Services Details
+                  </a>
+                </li>
+                <li>
+                  <a className="dropdown-item" href="/page-team">
+                    Our Team
+                  </a>
+                </li>
+                <li>
+                  <a className="dropdown-item" href="/page-team-details">
+                    Team Details
+                  </a>
+                </li>
+                <li>
+                  <a className="dropdown-item" href="/page-contact">
+                    Contact Us
+                  </a>
+                </li>
+                <li>
+                  <a className="dropdown-item" href="/page-FAQ">
+                    FAQS
+                  </a>
+                </li>
+                <li>
+                  <a className="dropdown-item" href="/page-404">
+                    Error 404
+                  </a>
+                </li>
+              </ul>
+            </li> */}
+            {/* <li
+              onMouseLeave={handleDropdownMouseLeave}
+              onMouseMove={handleDropdownMouseMove}
+              className="nav-item dropdown"
+            >
+              <a
+                className="nav-link dropdown-toggle"
+                data-toggle="dropdown"
+                href="#"
+                role="button"
+                aria-haspopup="true"
+                aria-expanded="false"
+              >
+                <span className="rolling-text">Blogs</span>
+              </a>
+              <div className="dropdown-menu">
+                <a className="dropdown-item" href="/blog-classic">
+                  Blog Standerd
+                </a>
+                <a className="dropdown-item" href="/blog-grid-sidebar">
+                  Grid With Sidebar
+                </a>
+                <a className="dropdown-item" href="/blog-grid-3column">
+                  Grid Three Column
+                </a>
+                <a className="dropdown-item" href="/blog-details">
+                  Blog Details
+                </a>
+              </div>
+            </li> */}
+            {/* <li className="nav-item">
+              <a className="nav-link" href="/page-contact">
+                <span className="rolling-text">Contact Us</span>
+              </a>
+            </li> */}
+          </ul>
+        </div>
+
+        <div className="contact-button">
+          <CalendlyPopup text="Book a call" className="butn butn-sm butn-bg main-colorbg radius-5 tw:text-white" rootElement={rootElement} />
+          {/* <a
+            href="/page-contact"
+            className="butn butn-sm butn-bg main-colorbg radius-5"
+          >
+            <span className="text">Let&apos;s contact</span>
+          </a> */}
+        </div>
+      </div>
+    </nav>
+  );
+}
+
+export default Navbar;
