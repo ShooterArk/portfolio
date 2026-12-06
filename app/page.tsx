@@ -34,13 +34,13 @@ export default function Home() {
           {/* <div id="about">
             <About />
           </div> */}
+          <Testimonials />
+          <Portfolio />
+          <Clients />
           <div id="services">
             <Services />
           </div>
-          <Portfolio />
           <TechStack />
-          <Testimonials />
-          <Clients />
           {/* <Blog /> */}
           {/* <Marq2 /> */}
           <ProjectInquiry />
