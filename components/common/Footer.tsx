@@ -1,7 +1,7 @@
 "use client";
 import React, { useEffect, useRef, useState } from "react";
 import CalendlyPopup from "../home-personal/Calendly";
-import { Link } from "react-scroll";
+import Link from "next/link";
 
 function Footer() {
   const [rootElement, setRootElement] = useState(null);
@@ -25,11 +25,11 @@ function Footer() {
           </div>
           <div className="col-lg-4">
             <div className="column md-mb50">
-              <h6 className="sub-title mb-30">Contact</h6>
+              {/* <h6 className="sub-title mb-30">Contact</h6>
               <h6 className="p-color fw-400" style={{fontSize: 16, lineHeight: 1.5}}>
                 Address 3rd Floor, Plaza 39, <br /> Westeria Road, Sector A Commercial, <br />
                 DHA Phase 2, Islamabad, 45730, Pakistan.
-              </h6>
+              </h6> */}
               <h6 className="p-color fw-400 mt-20 mb-15" style={{fontSize: 16}}>
                 <a href="mailto:yawar.uet@gmail.com">yawar.uet@gmail.com</a>
               </h6>
@@ -40,15 +40,10 @@ function Footer() {
           </div>
           <div className="col-lg-2 ">
             <div className="column md-mb50">
-              <h6 className="sub-title mb-30">Links</h6>
-              <ul className="rest fz-14 opacity-7">
-                <li className="mb-15">
-                  <Link
-                    to="about"
-                    className="cursor-pointer"
-                    smooth={true}
-                    duration={500}
-                  >
+              {/* <h6 className="sub-title mb-30">Links</h6> */}
+              <ul className="rest fz-14 opacity-7 tw:flex tw:gap-8 tw:items-center tw:flex-row">
+                <li className="">
+                  <Link href="/about" className="cursor-pointer">
                     About
                   </Link>
                 </li>
@@ -70,7 +65,7 @@ function Footer() {
                     rootElement={rootElement}
                   />
                 </li>
-                <li className="rest social-icon d-flex align-items-center mt-20">
+                <li className="rest social-icon d-flex align-items-center">
                   <span className="cursor-pointer">
                   <a
                     href="https://www.linkedin.com/in/yawarshah1/"
