@@ -41,8 +41,19 @@ function Portfolio() {
   useEffect(() => {
     Playing();
 
+    // Pinning fixes each card's height inline at setup. The images carry
+    // width/height so their space is reserved before they load, but if a
+    // card's layout still changes once an image arrives, re-measure so the
+    // card grows to fit instead of the image being cut off at the bottom.
+    const pending = Array.from(
+      document.querySelectorAll<HTMLImageElement>('.cards .card-item img')
+    ).filter((img) => !img.complete);
+    const refresh = () => ScrollTrigger.refresh();
+    pending.forEach((img) => img.addEventListener('load', refresh, { once: true }));
+
     // Clean up function
     return () => {
+      pending.forEach((img) => img.removeEventListener('load', refresh));
       // Dispose GSAP ScrollTrigger instances
       ScrollTrigger.getAll().forEach((instance) => instance.kill());
     };
@@ -111,7 +122,7 @@ function Portfolio() {
               </div>
               <div className="col-lg-7">
                 <div className="img">
-                  <img loading="lazy" src="/assets/imgs/company-images/rsvlts.webp" alt="rsvlts" />
+                  <img loading="lazy" width={2049} height={1250} src="/assets/imgs/company-images/rsvlts.webp" alt="rsvlts" />
                 </div>
               </div>
             </div>
@@ -147,7 +158,7 @@ function Portfolio() {
               </div>
               <div className="col-lg-7">
                 <div className="img">
-                  <img loading="lazy" src="/assets/imgs/company-images/HIT.webp" alt="hit" />
+                  <img loading="lazy" width={1920} height={1249} src="/assets/imgs/company-images/HIT.webp" alt="hit" />
                 </div>
               </div>
             </div>
@@ -183,7 +194,7 @@ function Portfolio() {
               </div>
               <div className="col-lg-7">
                 <div className="img">
-                  <img loading="lazy"
+                  <img loading="lazy" width={1920} height={1249}
                     src="/assets/imgs/company-images/datacakes.webp"
                     alt="datacakes"
                   />
@@ -222,7 +233,7 @@ function Portfolio() {
               </div>
               <div className="col-lg-7">
                 <div className="img">
-                  <img loading="lazy"
+                  <img loading="lazy" width={1920} height={1249}
                     src="/assets/imgs/company-images/narchie.webp"
                     alt="narchie"
                   />
@@ -264,7 +275,7 @@ function Portfolio() {
               </div>
               <div className="col-lg-7">
                 <div className="img">
-                  <img loading="lazy"
+                  <img loading="lazy" width={1920} height={1249}
                     src="/assets/imgs/company-images/Contrax.webp"
                     alt="contrax"
                   />
@@ -303,7 +314,7 @@ function Portfolio() {
               </div>
               <div className="col-lg-7">
                 <div className="img">
-                  <img loading="lazy"
+                  <img loading="lazy" width={1920} height={1249}
                     src="/assets/imgs/company-images/kleta.webp"
                     alt="kleta"
                   />
@@ -343,7 +354,7 @@ function Portfolio() {
               </div>
               <div className="col-lg-7">
                 <div className="img">
-                  <img loading="lazy"
+                  <img loading="lazy" width={1920} height={1249}
                     src="/assets/imgs/company-images/squadra.webp"
                     alt="squadra"
                   />
@@ -382,7 +393,7 @@ function Portfolio() {
               </div>
               <div className="col-lg-7">
                 <div className="img">
-                  <img loading="lazy" src="/assets/imgs/company-images/gfy.webp" alt="gfy" />
+                  <img loading="lazy" width={1920} height={1249} src="/assets/imgs/company-images/gfy.webp" alt="gfy" />
                 </div>
               </div>
             </div>
