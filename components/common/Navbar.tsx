@@ -1,16 +1,9 @@
 'use client';
-import React, { useContext, useEffect, useState } from 'react';
+import React, { useEffect } from 'react';
 import Link from 'next/link';
 import CalendlyPopup from '../home-personal/Calendly';
-import { RootRefContext } from './RootRefContext';
 
 function Navbar() {
-  const [rootElement, setRootElement] = useState<HTMLElement | null>(null);
-  const rootRef = useContext(RootRefContext);
-  useEffect(() => {
-    setRootElement(rootRef.current);
-  }, []);
-
   function handleScroll() {
     const bodyScroll = window.scrollY;
     const navbar = document.querySelector('.navbar');
@@ -22,9 +15,6 @@ function Navbar() {
   useEffect(() => {
     window.addEventListener('scroll', handleScroll);
     return () => window.removeEventListener('scroll', handleScroll);
-  }, []);
-  useEffect(() => {
-    setRootElement(rootRef.current);
   }, []);
 
   function handleDropdownMouseMove(event: React.MouseEvent<HTMLElement>) {
@@ -47,7 +37,7 @@ function Navbar() {
             wrapping the Calendly <button>, which is invalid HTML. The menu it
             toggled is commented out below, so it's a plain wrapper now. */}
         <div className="navbar-toggler">
-          <CalendlyPopup text="Book a call" className="butn butn-sm butn-bg main-colorbg radius-5 tw:text-white" rootElement={rootElement} />
+          <CalendlyPopup text="Book a call" className="butn butn-sm butn-bg main-colorbg radius-5 tw:text-white" />
         </div>
 
         <div
@@ -228,7 +218,7 @@ function Navbar() {
         </div>
 
         <div className="contact-button">
-          <CalendlyPopup text="Book a call" className="butn butn-sm butn-bg main-colorbg radius-5 tw:text-white" rootElement={rootElement} />
+          <CalendlyPopup text="Book a call" className="butn butn-sm butn-bg main-colorbg radius-5 tw:text-white" />
           {/* <a
             href="/page-contact"
             className="butn butn-sm butn-bg main-colorbg radius-5"

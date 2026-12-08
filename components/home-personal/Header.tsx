@@ -1,9 +1,8 @@
 'use client';
 // Client component only for the Calendly popup; the markup itself renders on
 // the server and is visible on first paint (no intro animation).
-import React, { useContext, useEffect, useState } from 'react';
+import React from 'react';
 import CalendlyPopup from './Calendly';
-import { RootRefContext } from '../common/RootRefContext';
 
 // The hero background is the page's LCP element. As a CSS background the
 // browser only discovers it after all stylesheets load, so preload it.
@@ -12,18 +11,10 @@ import { RootRefContext } from '../common/RootRefContext';
 const HERO_IMAGE = '/assets/imgs/hero-image.webp';
 
 function Header() {
-  const [rootElement, setRootElement] = useState<HTMLElement | null>(null);
-  const rootRef = useContext(RootRefContext);
-
-  useEffect(() => {
-    setRootElement(rootRef.current);
-  }, []);
-
   return (
     <>
     <link rel="preload" as="image" href={HERO_IMAGE} fetchPriority="high" />
     <div
-      ref={rootRef}
       className="header header-personal valign bg-img"
       style={{ backgroundImage: `url('${HERO_IMAGE}')` }}
       data-overlay-dark="2"
@@ -48,7 +39,7 @@ function Header() {
                     </p>
                   </div>
                   <div className="d-flex align-items-center mt-60">
-                    <CalendlyPopup text="Book a call" className="butn butn-md butn-bord radius-30" rootElement={rootElement} />
+                    <CalendlyPopup text="Book a call" className="butn butn-md butn-bord radius-30" />
                     <div className="icon-img-60 ml-20">
                       <img
                         src="/assets/imgs/icon-img/arrow-down-big.png"

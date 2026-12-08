@@ -1,22 +1,15 @@
 "use client"
-import React, { useEffect, useRef, useState } from 'react';
+import React from 'react';
 import CalendlyPopup from '../home-personal/Calendly';
 
 function Marq2() {
-  const [rootElement, setRootElement] = useState(null);
-  const rootRef = useRef(null);
-
-  useEffect(() => {
-    setRootElement(rootRef.current); 
-  }, []);
-
   const marquess = ['Get In Touch']; // Replace with your actual array
   const AllMarquess = Array(6).fill(marquess).flat();
   const contact = ['Contact Me']; // Replace with your actual array
   const AllContact = Array(6).fill(contact).flat();
 
   return (
-    <section className="call-marq section-padding o-hidden" ref={rootRef}>
+    <section className="call-marq section-padding o-hidden">
       <div className="main-marq lrg sub-bg pt-20 pb-20">
         <div className="slide-har st1">
           <div className="box">
@@ -24,7 +17,7 @@ function Marq2() {
               <div key={i} className="item">
                 <h4 className="d-flex align-items-center">
                   <span style={{ cursor: 'pointer' }}>
-                  <CalendlyPopup text=  {item} className="bg-transparent text-white border-0" rootElement={rootElement} />
+                  <CalendlyPopup text=  {item} className="bg-transparent text-white border-0" />
                   </span>
                   <span className="icon-img-50 ml-40">
                     <img loading="lazy" src="/assets/imgs/star.png" alt="" />
@@ -36,7 +29,7 @@ function Marq2() {
               <div key={i} className="item">
                 <h4 className="d-flex align-items-center">
                   <span  style={{ cursor: 'pointer' }}>
-                  <CalendlyPopup text=  {item} className="bg-transparent text-white border-0" rootElement={rootElement} />
+                  <CalendlyPopup text=  {item} className="bg-transparent text-white border-0" />
                   </span>
                   <span className="icon-img-50 ml-40">
                     <img loading="lazy" src="/assets/imgs/star.png" alt="" />
@@ -56,7 +49,7 @@ function Marq2() {
                 <h4 className="d-flex align-items-center">
                   <span  style={{ cursor: 'pointer' }}>
                     {/* {item} */}
-               <CalendlyPopup text=  {item} className="bg-transparent text-white border-0" rootElement={rootElement} />
+               <CalendlyPopup text=  {item} className="bg-transparent text-white border-0" />
 
                   </span>
                 </h4>
@@ -68,7 +61,7 @@ function Marq2() {
               <div key={i} className="item">
                 <h4 className="d-flex align-items-center">
                   <span  style={{ cursor: 'pointer' }}>
-                  <CalendlyPopup text=  {item} className="bg-transparent text-white border-0" rootElement={rootElement} />
+                  <CalendlyPopup text=  {item} className="bg-transparent text-white border-0" />
                   </span>
                 </h4>
               </div>

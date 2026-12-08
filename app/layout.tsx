@@ -6,7 +6,6 @@ import Lines from '@/components/common/Lines';
 import ProgressScroll from '@/components/common/ProgressScroll';
 import Cursor from '@/components/common/cusor';
 import Navbar from '@/components/common/Navbar';
-import { RootRefProvider } from '@/components/common/RootRefContext';
 import { PostHogProvider } from '@/helpers/posthog-provider';
 import type { Metadata } from 'next';
 
@@ -41,25 +40,23 @@ export default function RootLayout({ children }: LayoutProps<'/'>) {
   return (
     <html lang="en">
       <PostHogProvider>
-        <RootRefProvider>
-          <body className={jakarta.className} suppressHydrationWarning>
-            {stylesheets.map((href) => (
-              <link key={href} rel="stylesheet" href={href} precedence="default" />
-            ))}
-            <Cursor />
-            <ProgressScroll />
-            <Lines />
-            <Navbar />
-            {children}
-            {/* WOW.js reveal-on-scroll for `.wow` elements, all below the fold.
-                Everything else the template loaded globally (Bootstrap JS, GSAP
-                x2, TweenMax, ScrollSmoother, Isotope, imagesLoaded, Splitting,
-                countdown, charming) was unused: components import gsap and
-                isotope-layout from npm. lazyOnload so it never competes with
-                first paint and runs after the page has hydrated. */}
-            <Script src="/assets/js/wow-init.js" strategy="lazyOnload" />
-          </body>
-        </RootRefProvider>
+        <body className={jakarta.className} suppressHydrationWarning>
+          {stylesheets.map((href) => (
+            <link key={href} rel="stylesheet" href={href} precedence="default" />
+          ))}
+          <Cursor />
+          <ProgressScroll />
+          <Lines />
+          <Navbar />
+          {children}
+          {/* WOW.js reveal-on-scroll for `.wow` elements, all below the fold.
+              Everything else the template loaded globally (Bootstrap JS, GSAP
+              x2, TweenMax, ScrollSmoother, Isotope, imagesLoaded, Splitting,
+              countdown, charming) was unused: components import gsap and
+              isotope-layout from npm. lazyOnload so it never competes with
+              first paint and runs after the page has hydrated. */}
+          <Script src="/assets/js/wow-init.js" strategy="lazyOnload" />
+        </body>
       </PostHogProvider>
     </html>
   );

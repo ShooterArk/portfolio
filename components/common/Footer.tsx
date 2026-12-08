@@ -1,18 +1,11 @@
 "use client";
-import React, { useEffect, useRef, useState } from "react";
+import React from "react";
 import CalendlyPopup from "../home-personal/Calendly";
 import Link from "next/link";
 
 function Footer() {
-  const [rootElement, setRootElement] = useState(null);
-  const rootRef = useRef(null);
-
-  useEffect(() => {
-    setRootElement(rootRef.current);
-  }, []);
-
   return (
-    <footer className="clean-footer crev" ref={rootRef}>
+    <footer className="clean-footer crev">
       <div className="container pb-40 pt-40 ontop">
         <div
           className="row justify-content-between"
@@ -62,7 +55,6 @@ function Footer() {
                   <CalendlyPopup
                     text="Contact"
                     className="bg-transparent text-white border-0"
-                    rootElement={rootElement}
                   />
                 </li>
                 <li className="rest social-icon d-flex align-items-center">
